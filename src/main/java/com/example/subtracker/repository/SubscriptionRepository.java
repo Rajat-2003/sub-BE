@@ -23,5 +23,7 @@ public interface SubscriptionRepository extends JpaRepository<Subscription, Long
     // Custom query to find subscriptions by user and category
     @Query("SELECT s FROM Subscription s WHERE s.user = :user AND s.category = :category")
     List<Subscription> findByUserAndCategory(@Param("user") User user, @Param("category") Subscription.Category category);
+
+
     
 }

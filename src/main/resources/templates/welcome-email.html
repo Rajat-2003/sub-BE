@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to SubTracker</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #10B981; color: white; padding: 20px; text-align: center; }
+        .content { background: #f9fafb; padding: 20px; }
+        .footer { text-align: center; padding: 20px; color: #6b7280; font-size: 12px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🎉 Welcome to SubTracker!</h1>
+    </div>
+
+    <div class="content">
+        <p>Hello <span th:text="${user.username}">User</span>,</p>
+        <p>Welcome to SubTracker! We're excited to help you manage your subscriptions and save money.</p>
+
+        <p>With SubTracker, you can:</p>
+        <ul>
+            <li>Track all your subscriptions in one place</li>
+            <li>Get reminders before renewals</li>
+            <li>Analyze your spending patterns</li>
+            <li>Identify unused subscriptions</li>
+        </ul>
+
+        <p>To get started, simply add your first subscription to your dashboard.</p>
+
+        <p style="text-align: center; margin: 30px 0;">
+            <a href="http://localhost:5173/dashboard"
+               style="background: #10B981; color: white; padding: 12px 24px;
+                          text-decoration: none; border-radius: 6px; display: inline-block;">
+                Go to Dashboard
+            </a>
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>Happy tracking!<br>The SubTracker Team</p>
+    </div>
+</div>
+</body>
+</html>
